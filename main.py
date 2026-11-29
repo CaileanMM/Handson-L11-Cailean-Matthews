@@ -94,9 +94,25 @@ def task1_pipelines():
 
     # full pipeline
     categorical, numeric = feature_columns(trainDF)
-    # TODO: indexer, encoder, assembler, LinearRegression; fit the Pipeline on trainDF;
-    #       results.append(evaluate("full", <predictions on testDF>)); save the model
-    return None
+    indexOutputCols = [c + "Index" for c in categorical]
+    oheOutputCols = [c + "OHE" for c in categorical]
+    stringIndexer = StringIndexer(inputCols=categorical, outputCols=indexOutputCols,
+                                  handleInvalid="skip")
+    oheEncoder = OneHotEncoder(inputCols=indexOutputCols, outputCols=oheOutputCols)
+    fullAssembler = VectorAssembler(inputCols=oheOutputCols + numeric, outputCol="features")
+    fullLr = LinearRegression(featuresCol="features", labelCol="price")
+    full = Pipeline(stages=[stringIndexer, oheEncoder, fullAssembler, fullLr]).fit(trainDF)
+
+    predDF = full.transform(testDF)
+    results.append(evaluate("full", predDF))
+    print(f"full model: {len(fullAssembler.getInputCols())} assembler inputs, "
+          f"{full.stages[-1].numFeatures} features")
+    predDF.select("neighbourhood_cleansed", "room_type", "bedrooms", "price",
+                  sround("prediction", 1).alias("prediction")).show(5, truncate=False)
+
+    full.write().overwrite().save(model_dir)
+    print(f"full PipelineModel saved to {model_dir}")
+    return results
 
 
 # ---------------------------------------------------------------- Task 2: score with the saved model
@@ -107,8 +123,20 @@ def task2_score():
     output/task2/predictions. Print the stage class names of the loaded model and the
     RMSE of its predictions. Return the DataFrame you wrote.
     """
-    # TODO
-    return None
+    model = PipelineModel.load(model_dir)
+    print("stages:", [type(s).__name__ for s in model.stages])
+
+    testDF = spark.read.parquet(f"{data_dir}/split/test")
+    predDF = model.transform(testDF)
+    evaluate("loaded full model", predDF)
+
+    outDF = predDF.select("neighbourhood_cleansed", "room_type", "bedrooms", "price",
+                          sround("prediction", 1).alias("prediction"))
+    outDF.coalesce(1).write.mode("overwrite").option("header", True) \
+        .csv(f"{out_dir}/predictions")
+    print(f"{testDF.count()} test rows, {outDF.count()} predictions written")
+    outDF.show(5, truncate=False)
+    return outDF
 
 
 # ---------------------------------------------------------------- main

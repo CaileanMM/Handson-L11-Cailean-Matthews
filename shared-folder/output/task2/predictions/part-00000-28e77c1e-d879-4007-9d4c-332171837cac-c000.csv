@@ -1,0 +1,1385 @@
+neighbourhood_cleansed,room_type,bedrooms,price,prediction
+Bayview,Entire home/apt,1.0,95.0,98.3
+Bernal Heights,Private room,1.0,86.0,18.5
+Bernal Heights,Entire home/apt,2.0,220.0,264.1
+Bernal Heights,Private room,1.0,130.0,143.8
+Castro/Upper Market,Private room,1.0,95.0,174.8
+Castro/Upper Market,Entire home/apt,2.0,199.0,118.8
+Castro/Upper Market,Entire home/apt,1.0,190.0,200.9
+Downtown/Civic Center,Entire home/apt,1.0,422.0,235.4
+Glen Park,Entire home/apt,1.0,270.0,173.8
+Glen Park,Entire home/apt,3.0,200.0,386.6
+Glen Park,Private room,1.0,105.0,118.4
+Haight Ashbury,Entire home/apt,3.0,210.0,352.6
+Haight Ashbury,Entire home/apt,2.0,155.0,218.4
+Inner Richmond,Entire home/apt,1.0,150.0,173.8
+Inner Richmond,Private room,1.0,77.0,94.2
+Inner Richmond,Entire home/apt,2.0,150.0,259.7
+Marina,Private room,1.0,450.0,225.4
+Mission,Entire home/apt,1.0,249.0,178.2
+Mission,Entire home/apt,2.0,10000.0,355.4
+Mission,Private room,1.0,115.0,30.8
+Nob Hill,Private room,1.0,200.0,-22.1
+Nob Hill,Entire home/apt,2.0,160.0,324.4
+Noe Valley,Private room,1.0,120.0,144.4
+Noe Valley,Entire home/apt,1.0,239.0,137.9
+Outer Mission,Entire home/apt,1.0,200.0,120.5
+Outer Richmond,Entire home/apt,2.0,145.0,233.0
+Outer Richmond,Entire home/apt,0.0,43.0,55.4
+Pacific Heights,Private room,1.0,57.0,124.8
+Potrero Hill,Private room,1.0,80.0,109.0
+Potrero Hill,Private room,1.0,110.0,132.4
+Russian Hill,Entire home/apt,2.0,650.0,362.4
+South of Market,Private room,1.0,119.0,96.8
+South of Market,Shared room,1.0,2281.0,38.8
+South of Market,Private room,1.0,110.0,134.4
+West of Twin Peaks,Entire home/apt,0.0,112.0,91.7
+West of Twin Peaks,Entire home/apt,1.0,120.0,156.9
+West of Twin Peaks,Entire home/apt,3.0,395.0,417.9
+Western Addition,Entire home/apt,1.0,297.0,149.9
+Western Addition,Entire home/apt,1.0,163.0,297.6
+Western Addition,Private room,1.0,100.0,213.9
+Western Addition,Entire home/apt,1.0,165.0,204.1
+Bernal Heights,Entire home/apt,1.0,200.0,152.7
+Bernal Heights,Private room,2.0,76.0,213.5
+Chinatown,Entire home/apt,1.0,200.0,228.6
+Chinatown,Private room,1.0,150.0,143.3
+Glen Park,Entire home/apt,1.0,155.0,146.9
+Glen Park,Private room,1.0,73.0,16.8
+Haight Ashbury,Private room,1.0,140.0,84.4
+Mission,Entire home/apt,1.0,105.0,138.6
+Mission,Entire home/apt,3.0,325.0,451.6
+Outer Mission,Entire home/apt,2.0,118.0,250.0
+Outer Sunset,Entire home/apt,2.0,400.0,241.3
+Potrero Hill,Private room,1.0,125.0,146.4
+South of Market,Private room,1.0,250.0,167.0
+South of Market,Private room,1.0,125.0,194.3
+South of Market,Shared room,1.0,200.0,75.4
+Visitacion Valley,Private room,1.0,80.0,66.3
+Western Addition,Entire home/apt,3.0,350.0,462.2
+Western Addition,Shared room,1.0,67.0,25.2
+Bayview,Private room,1.0,150.0,99.4
+Mission,Private room,1.0,110.0,95.8
+Mission,Private room,1.0,150.0,148.7
+Nob Hill,Private room,0.0,100.0,22.2
+South of Market,Entire home/apt,0.0,120.0,114.3
+Western Addition,Private room,1.0,95.0,137.4
+Western Addition,Private room,1.0,95.0,138.0
+Nob Hill,Private room,0.0,72.0,99.1
+Haight Ashbury,Shared room,1.0,33.0,127.3
+Downtown/Civic Center,Private room,1.0,70.0,65.8
+Downtown/Civic Center,Private room,0.0,95.0,65.7
+Castro/Upper Market,Entire home/apt,0.0,141.0,67.7
+Downtown/Civic Center,Private room,0.0,70.0,137.2
+Downtown/Civic Center,Private room,0.0,70.0,203.9
+Haight Ashbury,Entire home/apt,1.0,157.0,116.5
+Marina,Entire home/apt,3.0,260.0,574.8
+Nob Hill,Private room,1.0,60.0,242.7
+Nob Hill,Private room,1.0,53.0,148.1
+Lakeshore,Private room,1.0,70.0,42.2
+Russian Hill,Entire home/apt,0.0,147.0,209.9
+South of Market,Entire home/apt,1.0,184.0,274.6
+Castro/Upper Market,Entire home/apt,1.0,110.0,154.5
+Castro/Upper Market,Entire home/apt,2.0,135.0,270.7
+North Beach,Shared room,1.0,38.0,245.5
+North Beach,Shared room,1.0,38.0,264.1
+North Beach,Shared room,1.0,38.0,242.0
+North Beach,Private room,1.0,95.0,117.6
+North Beach,Shared room,1.0,555.0,212.0
+Presidio Heights,Entire home/apt,1.0,113.0,286.2
+South of Market,Shared room,1.0,30.0,110.1
+Noe Valley,Entire home/apt,1.0,114.0,32.9
+Chinatown,Entire home/apt,1.0,140.0,188.7
+Downtown/Civic Center,Entire home/apt,0.0,77.0,77.3
+Downtown/Civic Center,Entire home/apt,2.0,125.0,329.8
+Downtown/Civic Center,Entire home/apt,1.0,219.0,222.3
+Bayview,Entire home/apt,2.0,110.0,221.4
+Castro/Upper Market,Entire home/apt,0.0,113.0,149.9
+Castro/Upper Market,Private room,1.0,150.0,102.2
+Crocker Amazon,Private room,0.0,60.0,2.2
+Financial District,Entire home/apt,1.0,175.0,292.7
+Haight Ashbury,Entire home/apt,2.0,450.0,429.1
+Inner Sunset,Entire home/apt,2.0,3800.0,-144.7
+Inner Sunset,Entire home/apt,3.0,1200.0,435.4
+Inner Sunset,Private room,1.0,125.0,110.8
+Lakeshore,Entire home/apt,1.0,133.0,103.3
+Marina,Private room,1.0,75.0,139.0
+Mission,Entire home/apt,2.0,100.0,287.1
+Mission,Entire home/apt,1.0,145.0,318.2
+Mission,Private room,1.0,150.0,226.8
+Nob Hill,Entire home/apt,2.0,375.0,250.2
+Nob Hill,Entire home/apt,3.0,900.0,552.8
+Nob Hill,Entire home/apt,0.0,250.0,209.5
+Nob Hill,Entire home/apt,1.0,110.0,211.0
+North Beach,Private room,1.0,150.0,140.7
+Ocean View,Entire home/apt,2.0,125.0,254.9
+Ocean View,Entire home/apt,1.0,149.0,133.3
+Outer Sunset,Entire home/apt,2.0,280.0,232.6
+Parkside,Entire home/apt,2.0,175.0,346.6
+Potrero Hill,Entire home/apt,1.0,250.0,183.4
+South of Market,Entire home/apt,2.0,172.0,365.1
+South of Market,Entire home/apt,1.0,150.0,284.7
+Twin Peaks,Private room,1.0,85.0,120.1
+West of Twin Peaks,Entire home/apt,3.0,300.0,397.4
+West of Twin Peaks,Entire home/apt,3.0,500.0,525.1
+Western Addition,Private room,1.0,104.0,139.8
+Western Addition,Private room,1.0,60.0,159.1
+Western Addition,Entire home/apt,1.0,387.0,241.7
+Crocker Amazon,Private room,1.0,85.0,78.0
+Financial District,Private room,1.0,199.0,277.0
+Financial District,Entire home/apt,0.0,280.0,219.9
+Inner Richmond,Private room,1.0,50.0,16.9
+Marina,Private room,1.0,275.0,248.0
+Mission,Entire home/apt,1.0,125.0,191.6
+Mission,Entire home/apt,3.0,325.0,455.7
+Ocean View,Private room,1.0,38.0,-118.8
+Outer Sunset,Private room,1.0,65.0,103.2
+Outer Sunset,Private room,1.0,45.0,63.0
+Parkside,Private room,1.0,104.0,109.9
+Potrero Hill,Private room,1.0,80.0,141.6
+South of Market,Private room,1.0,90.0,121.2
+South of Market,Entire home/apt,0.0,88.0,109.3
+Western Addition,Private room,1.0,105.0,224.8
+Bayview,Private room,1.0,60.0,90.2
+Bayview,Private room,2.0,250.0,205.5
+Castro/Upper Market,Private room,1.0,71.0,167.2
+Downtown/Civic Center,Private room,1.0,50.0,121.1
+Mission,Entire home/apt,1.0,125.0,111.6
+Mission,Private room,1.0,56.0,186.3
+Ocean View,Entire home/apt,2.0,69.0,74.3
+Ocean View,Private room,1.0,59.0,129.4
+Haight Ashbury,Entire home/apt,0.0,87.0,84.6
+Nob Hill,Entire home/apt,0.0,88.0,181.7
+Ocean View,Private room,2.0,180.0,231.5
+Outer Sunset,Shared room,1.0,38.0,-33.2
+Outer Sunset,Private room,1.0,55.0,71.9
+Outer Richmond,Private room,1.0,50.0,84.9
+West of Twin Peaks,Private room,1.0,100.0,93.2
+Outer Richmond,Private room,1.0,55.0,102.8
+Western Addition,Private room,1.0,180.0,161.5
+Downtown/Civic Center,Private room,1.0,70.0,196.5
+Russian Hill,Shared room,1.0,80.0,129.8
+Downtown/Civic Center,Private room,1.0,71.0,83.9
+Financial District,Private room,1.0,129.0,289.7
+Financial District,Shared room,1.0,45.0,38.3
+Financial District,Shared room,1.0,45.0,93.7
+Haight Ashbury,Entire home/apt,1.0,127.0,146.3
+Haight Ashbury,Entire home/apt,1.0,107.0,97.0
+Haight Ashbury,Entire home/apt,2.0,115.0,281.7
+Noe Valley,Entire home/apt,1.0,105.0,195.5
+Seacliff,Entire home/apt,1.0,108.0,359.5
+Downtown/Civic Center,Private room,1.0,89.0,154.3
+Downtown/Civic Center,Private room,0.0,70.0,164.7
+Downtown/Civic Center,Entire home/apt,1.0,110.0,208.5
+Castro/Upper Market,Entire home/apt,1.0,175.0,226.7
+Pacific Heights,Entire home/apt,1.0,188.0,330.0
+South of Market,Entire home/apt,1.0,179.0,268.7
+Downtown/Civic Center,Private room,0.0,50.0,75.1
+South of Market,Shared room,1.0,40.0,-0.3
+Downtown/Civic Center,Private room,0.0,79.0,137.1
+Downtown/Civic Center,Private room,0.0,79.0,136.1
+Downtown/Civic Center,Private room,0.0,79.0,96.6
+Downtown/Civic Center,Private room,0.0,69.0,128.9
+Downtown/Civic Center,Private room,0.0,79.0,198.5
+Downtown/Civic Center,Private room,0.0,79.0,134.6
+Downtown/Civic Center,Private room,0.0,79.0,156.7
+Downtown/Civic Center,Private room,0.0,75.0,146.7
+Downtown/Civic Center,Private room,0.0,79.0,139.4
+Downtown/Civic Center,Private room,0.0,79.0,-3.7
+Downtown/Civic Center,Private room,0.0,69.0,141.0
+Crocker Amazon,Shared room,1.0,41.0,85.3
+Crocker Amazon,Shared room,1.0,40.0,68.8
+Mission,Entire home/apt,0.0,94.0,164.6
+Downtown/Civic Center,Entire home/apt,1.0,480.0,274.2
+Downtown/Civic Center,Entire home/apt,0.0,163.0,105.8
+Downtown/Civic Center,Entire home/apt,1.0,232.0,166.9
+Nob Hill,Entire home/apt,1.0,215.0,175.4
+Nob Hill,Entire home/apt,1.0,264.0,177.4
+Noe Valley,Entire home/apt,1.0,225.0,102.0
+North Beach,Entire home/apt,1.0,260.0,151.1
+Pacific Heights,Entire home/apt,1.0,240.0,212.9
+South of Market,Entire home/apt,0.0,219.0,75.5
+South of Market,Entire home/apt,1.0,243.0,140.9
+South of Market,Entire home/apt,0.0,197.0,87.1
+South of Market,Entire home/apt,2.0,387.0,291.0
+South of Market,Entire home/apt,1.0,281.0,155.3
+South of Market,Entire home/apt,2.0,293.0,290.6
+South of Market,Entire home/apt,1.0,177.0,150.9
+South of Market,Entire home/apt,2.0,276.0,245.9
+South of Market,Entire home/apt,1.0,264.0,180.4
+Western Addition,Entire home/apt,0.0,264.0,96.0
+Western Addition,Entire home/apt,0.0,215.0,95.5
+Bayview,Entire home/apt,2.0,225.0,204.1
+Bernal Heights,Entire home/apt,0.0,220.0,6.2
+Bernal Heights,Private room,1.0,63.0,27.5
+Bernal Heights,Entire home/apt,2.0,195.0,214.2
+Bernal Heights,Entire home/apt,1.0,178.0,147.4
+Bernal Heights,Entire home/apt,2.0,250.0,226.5
+Castro/Upper Market,Entire home/apt,1.0,310.0,157.8
+Castro/Upper Market,Entire home/apt,2.0,180.0,211.6
+Castro/Upper Market,Entire home/apt,2.0,200.0,231.5
+Castro/Upper Market,Entire home/apt,2.0,260.0,264.2
+Castro/Upper Market,Entire home/apt,2.0,240.0,343.8
+Castro/Upper Market,Entire home/apt,3.0,425.0,411.8
+Downtown/Civic Center,Shared room,1.0,60.0,-21.9
+Excelsior,Private room,1.0,104.0,-28.7
+Financial District,Private room,1.0,129.0,176.0
+Glen Park,Entire home/apt,1.0,150.0,141.6
+Glen Park,Private room,1.0,70.0,99.7
+Haight Ashbury,Entire home/apt,1.0,99.0,123.6
+Haight Ashbury,Entire home/apt,2.0,418.0,243.7
+Haight Ashbury,Entire home/apt,2.0,350.0,340.3
+Haight Ashbury,Entire home/apt,3.0,450.0,397.4
+Haight Ashbury,Entire home/apt,1.0,140.0,189.5
+Inner Sunset,Private room,3.0,400.0,435.3
+Marina,Entire home/apt,1.0,200.0,154.8
+Mission,Entire home/apt,3.0,300.0,405.0
+Mission,Entire home/apt,1.0,150.0,194.0
+Mission,Entire home/apt,0.0,125.0,30.7
+Mission,Entire home/apt,3.0,250.0,432.8
+Mission,Entire home/apt,1.0,319.0,204.9
+Mission,Entire home/apt,2.0,240.0,349.1
+Mission,Entire home/apt,3.0,450.0,417.7
+Mission,Entire home/apt,2.0,475.0,277.0
+Mission,Private room,1.0,125.0,117.5
+Mission,Entire home/apt,1.0,200.0,263.2
+Mission,Entire home/apt,2.0,185.0,297.5
+Nob Hill,Entire home/apt,2.0,300.0,387.9
+Noe Valley,Entire home/apt,4.0,525.0,532.6
+Noe Valley,Entire home/apt,1.0,185.0,202.6
+Noe Valley,Entire home/apt,1.0,165.0,106.2
+Noe Valley,Entire home/apt,2.0,404.0,368.5
+Noe Valley,Entire home/apt,2.0,349.0,316.2
+North Beach,Entire home/apt,1.0,450.0,171.6
+Ocean View,Entire home/apt,3.0,225.0,307.7
+Outer Mission,Entire home/apt,3.0,295.0,321.3
+Outer Richmond,Entire home/apt,2.0,300.0,270.5
+Outer Sunset,Entire home/apt,3.0,150.0,323.9
+Outer Sunset,Entire home/apt,2.0,245.0,204.2
+Pacific Heights,Entire home/apt,1.0,125.0,259.9
+Pacific Heights,Entire home/apt,1.0,267.0,234.1
+Potrero Hill,Entire home/apt,1.0,198.0,240.1
+Potrero Hill,Entire home/apt,2.0,230.0,283.0
+Presidio Heights,Private room,1.0,83.0,106.4
+Russian Hill,Private room,1.0,99.0,92.2
+Russian Hill,Entire home/apt,1.0,225.0,286.0
+South of Market,Entire home/apt,1.0,270.0,126.0
+South of Market,Shared room,1.0,311.0,90.3
+South of Market,Entire home/apt,1.0,420.0,334.9
+South of Market,Private room,1.0,85.0,138.1
+South of Market,Entire home/apt,1.0,600.0,284.3
+South of Market,Private room,1.0,88.0,142.8
+Visitacion Valley,Entire home/apt,2.0,224.0,264.8
+Western Addition,Entire home/apt,2.0,650.0,349.6
+Western Addition,Entire home/apt,2.0,300.0,338.7
+Bernal Heights,Entire home/apt,2.0,150.0,254.1
+Bernal Heights,Private room,1.0,234.0,88.2
+Castro/Upper Market,Entire home/apt,4.0,485.0,510.4
+Downtown/Civic Center,Shared room,1.0,65.0,152.1
+Financial District,Entire home/apt,1.0,209.0,279.8
+Haight Ashbury,Entire home/apt,2.0,375.0,360.4
+Inner Richmond,Entire home/apt,1.0,199.0,182.7
+Mission,Private room,1.0,56.0,131.8
+Mission,Entire home/apt,1.0,275.0,180.7
+Mission,Entire home/apt,1.0,4500.0,99.7
+Mission,Private room,1.0,120.0,81.8
+Mission,Private room,1.0,100.0,103.3
+Mission,Entire home/apt,3.0,425.0,329.6
+Mission,Entire home/apt,2.0,349.0,345.6
+Mission,Private room,1.0,100.0,60.4
+Noe Valley,Private room,1.0,73.0,54.2
+Noe Valley,Entire home/apt,2.0,247.0,240.9
+Outer Sunset,Private room,1.0,85.0,143.4
+Russian Hill,Entire home/apt,2.0,145.0,261.8
+South of Market,Entire home/apt,1.0,170.0,174.1
+Western Addition,Entire home/apt,2.0,249.0,249.0
+Western Addition,Entire home/apt,3.0,350.0,468.2
+Western Addition,Private room,1.0,200.0,80.7
+Western Addition,Private room,2.0,100.0,199.9
+Western Addition,Private room,1.0,125.0,122.5
+Castro/Upper Market,Entire home/apt,0.0,130.0,91.2
+Excelsior,Private room,1.0,100.0,57.0
+Mission,Private room,1.0,99.0,91.4
+Noe Valley,Entire home/apt,2.0,170.0,238.7
+Noe Valley,Entire home/apt,2.0,295.0,336.0
+Outer Mission,Private room,1.0,45.0,-42.9
+Outer Mission,Private room,1.0,75.0,18.3
+Outer Mission,Private room,1.0,53.0,25.9
+Western Addition,Entire home/apt,3.0,389.0,446.4
+Bernal Heights,Private room,1.0,99.0,59.2
+Bernal Heights,Entire home/apt,1.0,85.0,28.7
+Bernal Heights,Private room,1.0,75.0,102.5
+Excelsior,Private room,1.0,61.0,15.2
+Excelsior,Private room,1.0,65.0,-7.7
+Marina,Entire home/apt,2.0,300.0,422.1
+Outer Sunset,Entire home/apt,1.0,99.0,160.7
+South of Market,Private room,1.0,149.0,124.3
+South of Market,Private room,1.0,149.0,177.2
+Western Addition,Private room,2.0,230.0,262.0
+Western Addition,Entire home/apt,2.0,160.0,274.8
+Excelsior,Private room,1.0,55.0,54.9
+South of Market,Private room,1.0,65.0,224.1
+Financial District,Entire home/apt,2.0,250.0,447.3
+Pacific Heights,Private room,1.0,90.0,102.8
+Excelsior,Entire home/apt,2.0,149.0,197.5
+Western Addition,Entire home/apt,1.0,110.0,154.6
+South of Market,Shared room,1.0,40.0,-81.1
+Financial District,Entire home/apt,1.0,215.0,229.7
+Financial District,Entire home/apt,1.0,215.0,229.9
+Financial District,Entire home/apt,2.0,289.0,351.9
+South of Market,Entire home/apt,1.0,205.0,139.6
+Bayview,Private room,1.0,70.0,41.1
+Bernal Heights,Entire home/apt,3.0,440.0,380.2
+Bernal Heights,Entire home/apt,3.0,200.0,323.1
+Bernal Heights,Entire home/apt,3.0,175.0,375.7
+Bernal Heights,Entire home/apt,1.0,180.0,159.0
+Excelsior,Private room,1.0,85.0,2.1
+Haight Ashbury,Entire home/apt,1.0,198.0,107.4
+Haight Ashbury,Entire home/apt,1.0,99.0,88.3
+Inner Richmond,Entire home/apt,3.0,250.0,401.1
+Marina,Entire home/apt,2.0,450.0,400.6
+Mission,Entire home/apt,0.0,115.0,131.7
+Noe Valley,Private room,1.0,73.0,65.6
+Noe Valley,Entire home/apt,2.0,350.0,316.2
+Outer Richmond,Private room,1.0,82.0,-28.6
+Outer Sunset,Entire home/apt,2.0,180.0,192.0
+Outer Sunset,Private room,1.0,80.0,118.7
+South of Market,Entire home/apt,3.0,339.0,473.9
+Visitacion Valley,Entire home/apt,1.0,150.0,184.7
+West of Twin Peaks,Entire home/apt,2.0,125.0,185.4
+Western Addition,Private room,1.0,100.0,104.7
+Castro/Upper Market,Private room,1.0,200.0,71.4
+Mission,Entire home/apt,1.0,180.0,171.7
+Mission,Entire home/apt,0.0,500.0,164.0
+Nob Hill,Private room,1.0,68.0,190.5
+Ocean View,Entire home/apt,1.0,108.0,121.2
+Outer Sunset,Entire home/apt,1.0,105.0,127.3
+Outer Sunset,Entire home/apt,1.0,109.0,97.5
+Potrero Hill,Private room,1.0,123.0,172.2
+Twin Peaks,Entire home/apt,2.0,365.0,412.1
+West of Twin Peaks,Private room,1.0,90.0,115.6
+Western Addition,Entire home/apt,0.0,156.0,94.4
+Bernal Heights,Entire home/apt,1.0,100.0,133.2
+Outer Mission,Private room,1.0,95.0,40.6
+Outer Sunset,Private room,1.0,85.0,91.5
+Presidio Heights,Entire home/apt,1.0,150.0,267.4
+Bayview,Entire home/apt,4.0,550.0,415.6
+Mission,Private room,1.0,79.0,99.6
+Ocean View,Private room,1.0,66.0,3.9
+Outer Mission,Private room,1.0,85.0,123.3
+Outer Mission,Private room,1.0,75.0,105.4
+Outer Sunset,Private room,1.0,72.0,64.5
+Russian Hill,Private room,1.0,180.0,227.2
+Russian Hill,Private room,1.0,99.0,281.3
+Russian Hill,Private room,1.0,109.0,318.8
+Visitacion Valley,Entire home/apt,1.0,67.0,79.1
+Bayview,Private room,1.0,60.0,38.2
+Outer Richmond,Private room,1.0,89.0,86.6
+Crocker Amazon,Entire home/apt,0.0,50.0,24.8
+Mission,Private room,1.0,77.0,102.8
+West of Twin Peaks,Private room,1.0,58.0,61.3
+Crocker Amazon,Private room,1.0,90.0,94.8
+Downtown/Civic Center,Private room,1.0,115.0,102.6
+Inner Richmond,Private room,1.0,77.0,150.7
+Excelsior,Private room,1.0,48.0,11.5
+Inner Sunset,Entire home/apt,0.0,85.0,77.9
+Marina,Private room,1.0,209.0,242.8
+Marina,Private room,1.0,99.0,155.1
+Pacific Heights,Private room,1.0,121.0,201.4
+Downtown/Civic Center,Private room,1.0,110.0,146.9
+Western Addition,Private room,1.0,200.0,185.5
+Western Addition,Private room,1.0,200.0,207.1
+Bayview,Entire home/apt,2.0,120.0,126.4
+Bayview,Entire home/apt,0.0,100.0,30.4
+Bernal Heights,Entire home/apt,2.0,275.0,179.4
+Bernal Heights,Entire home/apt,3.0,400.0,386.9
+Bernal Heights,Entire home/apt,1.0,75.0,92.6
+Bernal Heights,Private room,1.0,55.0,46.0
+Bernal Heights,Entire home/apt,2.0,235.0,351.9
+Bernal Heights,Entire home/apt,3.0,600.0,498.8
+Bernal Heights,Entire home/apt,3.0,400.0,451.5
+Bernal Heights,Entire home/apt,2.0,124.0,286.4
+Castro/Upper Market,Entire home/apt,3.0,500.0,459.9
+Castro/Upper Market,Entire home/apt,2.0,260.0,335.7
+Castro/Upper Market,Entire home/apt,0.0,150.0,115.4
+Castro/Upper Market,Entire home/apt,3.0,349.0,414.9
+Castro/Upper Market,Private room,1.0,110.0,116.8
+Diamond Heights,Entire home/apt,3.0,295.0,402.8
+Downtown/Civic Center,Entire home/apt,1.0,125.0,167.2
+Downtown/Civic Center,Entire home/apt,1.0,250.0,204.7
+Downtown/Civic Center,Private room,1.0,299.0,259.1
+Excelsior,Entire home/apt,2.0,225.0,227.4
+Financial District,Entire home/apt,1.0,250.0,305.9
+Glen Park,Entire home/apt,3.0,1000.0,439.5
+Haight Ashbury,Entire home/apt,4.0,475.0,502.0
+Haight Ashbury,Private room,1.0,94.0,80.0
+Haight Ashbury,Entire home/apt,3.0,640.0,435.9
+Haight Ashbury,Private room,1.0,109.0,71.9
+Haight Ashbury,Entire home/apt,3.0,450.0,471.9
+Haight Ashbury,Entire home/apt,2.0,200.0,334.5
+Haight Ashbury,Entire home/apt,1.0,125.0,118.4
+Haight Ashbury,Private room,1.0,80.0,30.5
+Haight Ashbury,Entire home/apt,1.0,150.0,282.7
+Inner Richmond,Entire home/apt,3.0,485.0,413.1
+Inner Richmond,Private room,1.0,95.0,18.1
+Inner Richmond,Entire home/apt,4.0,599.0,552.2
+Inner Richmond,Entire home/apt,2.0,175.0,286.5
+Inner Richmond,Entire home/apt,0.0,175.0,87.5
+Inner Sunset,Entire home/apt,2.0,110.0,253.9
+Inner Sunset,Entire home/apt,1.0,99.0,108.9
+Inner Sunset,Entire home/apt,4.0,395.0,505.2
+Inner Sunset,Entire home/apt,3.0,700.0,450.5
+Inner Sunset,Entire home/apt,1.0,145.0,190.2
+Marina,Entire home/apt,3.0,800.0,536.7
+Marina,Entire home/apt,2.0,850.0,461.0
+Marina,Entire home/apt,1.0,169.0,242.9
+Marina,Entire home/apt,0.0,87.0,50.8
+Marina,Entire home/apt,1.0,220.0,291.5
+Mission,Entire home/apt,2.0,950.0,312.0
+Mission,Entire home/apt,5.0,590.0,608.3
+Mission,Entire home/apt,2.0,125.0,184.6
+Mission,Private room,1.0,80.0,35.2
+Mission,Entire home/apt,2.0,450.0,354.2
+Mission,Entire home/apt,2.0,250.0,366.1
+Mission,Entire home/apt,2.0,245.0,327.2
+Nob Hill,Entire home/apt,1.0,145.0,299.8
+Noe Valley,Entire home/apt,2.0,245.0,260.2
+Noe Valley,Private room,2.0,100.0,196.6
+Noe Valley,Entire home/apt,3.0,899.0,359.0
+Noe Valley,Entire home/apt,1.0,120.0,181.9
+Noe Valley,Entire home/apt,2.0,250.0,308.4
+Noe Valley,Private room,1.0,55.0,72.6
+Noe Valley,Entire home/apt,2.0,200.0,270.6
+Noe Valley,Entire home/apt,1.0,250.0,272.6
+North Beach,Entire home/apt,2.0,300.0,290.0
+North Beach,Private room,1.0,90.0,113.5
+North Beach,Entire home/apt,2.0,170.0,280.2
+Outer Mission,Entire home/apt,3.0,250.0,437.7
+Outer Richmond,Private room,1.0,120.0,156.5
+Outer Richmond,Entire home/apt,2.0,175.0,301.4
+Outer Richmond,Entire home/apt,3.0,700.0,429.2
+Outer Sunset,Entire home/apt,3.0,137.0,364.0
+Outer Sunset,Entire home/apt,3.0,350.0,439.4
+Outer Sunset,Private room,1.0,100.0,-86.0
+Outer Sunset,Entire home/apt,1.0,160.0,110.8
+Outer Sunset,Private room,1.0,99.0,104.0
+Pacific Heights,Entire home/apt,1.0,275.0,237.5
+Pacific Heights,Entire home/apt,0.0,129.0,47.3
+Pacific Heights,Private room,1.0,125.0,136.7
+Pacific Heights,Entire home/apt,4.0,650.0,684.7
+Pacific Heights,Entire home/apt,1.0,175.0,121.7
+Pacific Heights,Entire home/apt,3.0,490.0,487.6
+Presidio Heights,Entire home/apt,5.0,700.0,740.5
+Presidio Heights,Entire home/apt,5.0,1500.0,769.0
+Russian Hill,Entire home/apt,3.0,1075.0,478.5
+Russian Hill,Entire home/apt,3.0,600.0,524.3
+Russian Hill,Entire home/apt,5.0,750.0,749.2
+Russian Hill,Entire home/apt,1.0,699.0,339.2
+South of Market,Entire home/apt,1.0,160.0,265.0
+South of Market,Entire home/apt,3.0,600.0,477.2
+South of Market,Entire home/apt,1.0,194.0,104.3
+South of Market,Entire home/apt,2.0,127.0,432.0
+South of Market,Entire home/apt,0.0,125.0,148.9
+South of Market,Entire home/apt,0.0,145.0,171.6
+South of Market,Entire home/apt,0.0,195.0,114.3
+Visitacion Valley,Private room,1.0,100.0,51.4
+West of Twin Peaks,Entire home/apt,3.0,1000.0,358.3
+West of Twin Peaks,Entire home/apt,3.0,600.0,391.9
+Western Addition,Entire home/apt,1.0,200.0,177.5
+Western Addition,Entire home/apt,2.0,250.0,391.3
+Western Addition,Private room,1.0,60.0,106.9
+Western Addition,Entire home/apt,1.0,135.0,309.8
+Western Addition,Entire home/apt,2.0,150.0,383.9
+Western Addition,Entire home/apt,1.0,130.0,225.6
+Western Addition,Entire home/apt,1.0,75.0,184.1
+Western Addition,Entire home/apt,1.0,89.0,198.4
+Bayview,Entire home/apt,2.0,68.0,233.3
+Bernal Heights,Entire home/apt,3.0,500.0,326.8
+Bernal Heights,Entire home/apt,1.0,130.0,175.0
+Bernal Heights,Private room,1.0,75.0,125.1
+Diamond Heights,Entire home/apt,3.0,225.0,450.0
+Marina,Private room,1.0,43.0,104.1
+Mission,Private room,1.0,99.0,165.0
+Mission,Entire home/apt,2.0,250.0,245.6
+Mission,Entire home/apt,0.0,249.0,109.5
+Noe Valley,Private room,1.0,95.0,144.1
+Noe Valley,Entire home/apt,1.0,150.0,100.4
+Outer Mission,Entire home/apt,2.0,298.0,309.7
+Outer Richmond,Entire home/apt,2.0,206.0,323.2
+Potrero Hill,Entire home/apt,1.0,170.0,159.9
+Russian Hill,Entire home/apt,1.0,105.0,256.4
+South of Market,Shared room,1.0,179.0,47.8
+South of Market,Private room,1.0,62.0,98.2
+West of Twin Peaks,Entire home/apt,1.0,110.0,121.7
+Western Addition,Entire home/apt,2.0,300.0,380.0
+Bernal Heights,Entire home/apt,2.0,299.0,397.5
+Castro/Upper Market,Private room,1.0,232.0,147.5
+Glen Park,Entire home/apt,1.0,180.0,113.9
+Golden Gate Park,Entire home/apt,2.0,181.0,263.0
+Haight Ashbury,Entire home/apt,1.0,164.0,193.8
+Inner Richmond,Private room,1.0,85.0,43.5
+Marina,Entire home/apt,0.0,93.0,105.4
+Mission,Private room,1.0,89.0,150.1
+Nob Hill,Private room,1.0,290.0,278.4
+Noe Valley,Entire home/apt,2.0,499.0,364.3
+Russian Hill,Entire home/apt,3.0,170.0,305.2
+South of Market,Entire home/apt,2.0,249.0,406.5
+South of Market,Private room,1.0,125.0,163.0
+Western Addition,Entire home/apt,5.0,450.0,627.9
+Bernal Heights,Entire home/apt,1.0,100.0,76.8
+Castro/Upper Market,Entire home/apt,5.0,1450.0,808.8
+Castro/Upper Market,Private room,1.0,239.0,182.7
+Glen Park,Private room,1.0,100.0,-20.0
+Mission,Private room,3.0,72.0,261.8
+Outer Sunset,Entire home/apt,1.0,128.0,69.9
+Outer Sunset,Entire home/apt,0.0,90.0,4.5
+Russian Hill,Entire home/apt,2.0,450.0,454.0
+Twin Peaks,Private room,1.0,90.0,116.2
+Twin Peaks,Private room,1.0,80.0,63.0
+Bayview,Private room,1.0,49.0,0.2
+Haight Ashbury,Private room,1.0,98.0,140.8
+Inner Sunset,Entire home/apt,1.0,118.0,170.9
+Mission,Entire home/apt,0.0,99.0,96.4
+Nob Hill,Private room,1.0,100.0,140.1
+Outer Richmond,Entire home/apt,1.0,144.0,109.1
+Outer Richmond,Entire home/apt,1.0,100.0,119.9
+Outer Richmond,Entire home/apt,3.0,175.0,362.5
+Outer Sunset,Shared room,1.0,35.0,-65.6
+West of Twin Peaks,Private room,1.0,41.0,81.4
+Bernal Heights,Entire home/apt,2.0,180.0,189.6
+Haight Ashbury,Entire home/apt,0.0,150.0,9.7
+Haight Ashbury,Private room,1.0,90.0,26.8
+Chinatown,Entire home/apt,3.0,200.0,462.6
+Mission,Private room,1.0,70.0,54.1
+Outer Mission,Private room,1.0,79.0,89.5
+Western Addition,Private room,1.0,35.0,80.9
+Outer Sunset,Private room,1.0,48.0,39.8
+Outer Sunset,Private room,1.0,65.0,151.8
+Bernal Heights,Entire home/apt,3.0,215.0,290.8
+Downtown/Civic Center,Private room,0.0,140.0,6.7
+South of Market,Entire home/apt,0.0,160.0,164.7
+Parkside,Entire home/apt,0.0,57.0,90.2
+Chinatown,Shared room,1.0,30.0,45.7
+Chinatown,Shared room,1.0,30.0,65.9
+Castro/Upper Market,Entire home/apt,2.0,135.0,300.4
+Western Addition,Entire home/apt,2.0,135.0,253.3
+Marina,Entire home/apt,2.0,206.0,333.1
+Mission,Entire home/apt,5.0,481.0,632.1
+Nob Hill,Entire home/apt,1.0,191.0,284.0
+Pacific Heights,Entire home/apt,1.0,148.0,232.6
+Presidio Heights,Entire home/apt,1.0,124.0,220.8
+South of Market,Entire home/apt,2.0,258.0,246.2
+Excelsior,Private room,1.0,40.0,1.4
+Chinatown,Private room,1.0,205.0,216.5
+Haight Ashbury,Entire home/apt,3.0,208.0,308.2
+Mission,Entire home/apt,1.0,142.0,253.8
+Mission,Entire home/apt,1.0,99.0,155.2
+Western Addition,Entire home/apt,3.0,194.0,402.7
+Outer Mission,Shared room,1.0,40.0,-132.3
+Castro/Upper Market,Entire home/apt,2.0,203.0,368.2
+Chinatown,Entire home/apt,2.0,164.0,278.6
+Chinatown,Entire home/apt,1.0,140.0,241.8
+Chinatown,Entire home/apt,1.0,140.0,198.7
+Mission,Entire home/apt,1.0,156.0,170.2
+Mission,Entire home/apt,1.0,130.0,217.7
+Mission,Entire home/apt,1.0,130.0,197.9
+Russian Hill,Entire home/apt,2.0,355.0,353.8
+Russian Hill,Entire home/apt,2.0,206.0,372.7
+Russian Hill,Entire home/apt,2.0,355.0,376.1
+Russian Hill,Entire home/apt,2.0,196.0,343.6
+Downtown/Civic Center,Private room,1.0,171.0,257.6
+Downtown/Civic Center,Private room,0.0,199.0,163.4
+Downtown/Civic Center,Private room,0.0,199.0,156.9
+Downtown/Civic Center,Private room,0.0,199.0,163.9
+Downtown/Civic Center,Private room,0.0,199.0,166.2
+Downtown/Civic Center,Private room,0.0,199.0,167.1
+Downtown/Civic Center,Private room,0.0,220.0,188.2
+Downtown/Civic Center,Entire home/apt,0.0,87.0,118.3
+Downtown/Civic Center,Entire home/apt,0.0,80.0,110.7
+Downtown/Civic Center,Entire home/apt,0.0,81.0,115.4
+Downtown/Civic Center,Entire home/apt,0.0,86.0,130.5
+Downtown/Civic Center,Entire home/apt,0.0,85.0,121.5
+Downtown/Civic Center,Entire home/apt,0.0,86.0,121.1
+Downtown/Civic Center,Entire home/apt,0.0,75.0,97.2
+Downtown/Civic Center,Entire home/apt,0.0,79.0,123.3
+Mission,Entire home/apt,1.0,114.0,106.2
+Mission,Entire home/apt,1.0,115.0,142.9
+Mission,Private room,1.0,85.0,103.6
+Mission,Entire home/apt,0.0,86.0,104.7
+South of Market,Entire home/apt,2.0,310.0,378.0
+Chinatown,Private room,0.0,350.0,162.4
+Chinatown,Private room,0.0,350.0,82.0
+Bernal Heights,Entire home/apt,1.0,244.0,153.0
+Noe Valley,Entire home/apt,3.0,335.0,361.1
+North Beach,Entire home/apt,2.0,300.0,258.6
+North Beach,Entire home/apt,1.0,240.0,168.9
+Financial District,Entire home/apt,1.0,239.0,247.1
+Financial District,Entire home/apt,1.0,249.0,226.7
+Financial District,Entire home/apt,1.0,279.0,230.6
+South of Market,Entire home/apt,1.0,229.0,127.4
+South of Market,Entire home/apt,2.0,299.0,268.1
+South of Market,Entire home/apt,1.0,129.0,137.8
+South of Market,Entire home/apt,1.0,149.0,139.9
+South of Market,Entire home/apt,1.0,249.0,152.9
+Bayview,Entire home/apt,0.0,199.0,104.2
+Castro/Upper Market,Entire home/apt,2.0,350.0,298.4
+Chinatown,Entire home/apt,1.0,100.0,183.5
+Downtown/Civic Center,Entire home/apt,0.0,110.0,172.0
+Financial District,Entire home/apt,1.0,200.0,297.5
+Glen Park,Entire home/apt,2.0,250.0,353.5
+Haight Ashbury,Entire home/apt,2.0,169.0,363.3
+Inner Richmond,Entire home/apt,2.0,140.0,165.4
+Inner Sunset,Private room,1.0,150.0,129.5
+Inner Sunset,Entire home/apt,0.0,80.0,95.7
+Inner Sunset,Entire home/apt,1.0,121.0,82.4
+Marina,Entire home/apt,1.0,150.0,214.1
+Mission,Entire home/apt,2.0,170.0,228.5
+Mission,Entire home/apt,2.0,220.0,271.9
+Mission,Entire home/apt,2.0,120.0,217.8
+Mission,Private room,1.0,96.0,136.9
+Nob Hill,Entire home/apt,1.0,99.0,313.0
+Nob Hill,Entire home/apt,2.0,185.0,323.6
+North Beach,Entire home/apt,1.0,175.0,265.6
+Outer Richmond,Entire home/apt,1.0,70.0,72.8
+Outer Richmond,Entire home/apt,1.0,99.0,168.9
+Outer Richmond,Private room,3.0,170.0,397.3
+Outer Sunset,Private room,2.0,80.0,185.2
+Pacific Heights,Entire home/apt,1.0,156.0,255.9
+Parkside,Entire home/apt,2.0,209.0,286.6
+Potrero Hill,Entire home/apt,2.0,300.0,361.5
+Seacliff,Entire home/apt,1.0,650.0,623.9
+South of Market,Private room,1.0,110.0,205.1
+South of Market,Entire home/apt,2.0,415.0,377.4
+South of Market,Entire home/apt,1.0,299.0,413.1
+West of Twin Peaks,Entire home/apt,3.0,225.0,458.3
+Western Addition,Entire home/apt,3.0,300.0,494.4
+Western Addition,Private room,1.0,99.0,128.5
+Chinatown,Private room,0.0,700.0,102.2
+Glen Park,Entire home/apt,1.0,150.0,154.4
+Haight Ashbury,Entire home/apt,2.0,350.0,352.7
+Lakeshore,Entire home/apt,3.0,295.0,389.6
+Nob Hill,Entire home/apt,1.0,110.0,240.3
+North Beach,Entire home/apt,2.0,300.0,298.7
+Pacific Heights,Entire home/apt,1.0,160.0,289.3
+Western Addition,Entire home/apt,1.0,200.0,258.5
+Western Addition,Entire home/apt,1.0,160.0,192.8
+Inner Richmond,Entire home/apt,2.0,115.0,195.7
+Lakeshore,Shared room,1.0,45.0,88.9
+Lakeshore,Shared room,1.0,35.0,30.0
+Marina,Entire home/apt,1.0,195.0,264.0
+Mission,Private room,1.0,97.0,154.6
+Mission,Private room,1.0,89.0,160.3
+Outer Richmond,Private room,1.0,79.0,115.6
+Outer Richmond,Private room,1.0,79.0,118.1
+Outer Sunset,Private room,1.0,62.0,22.4
+Outer Sunset,Entire home/apt,5.0,260.0,607.4
+South of Market,Entire home/apt,2.0,120.0,253.7
+Nob Hill,Entire home/apt,4.0,989.0,717.2
+Potrero Hill,Private room,1.0,120.0,213.1
+South of Market,Entire home/apt,2.0,130.0,301.1
+South of Market,Entire home/apt,2.0,140.0,234.3
+South of Market,Entire home/apt,2.0,145.0,235.4
+Chinatown,Private room,1.0,66.0,113.5
+Chinatown,Private room,1.0,95.0,112.1
+Nob Hill,Private room,1.0,99.0,178.0
+North Beach,Private room,1.0,70.0,74.8
+North Beach,Private room,1.0,82.0,123.7
+Ocean View,Private room,1.0,59.0,140.6
+Ocean View,Private room,1.0,49.0,133.8
+Excelsior,Entire home/apt,5.0,599.0,828.2
+Inner Sunset,Private room,1.0,70.0,34.4
+Ocean View,Private room,1.0,57.0,94.6
+Ocean View,Private room,1.0,48.0,96.1
+Parkside,Private room,1.0,79.0,135.1
+Parkside,Private room,1.0,65.0,173.7
+South of Market,Entire home/apt,0.0,85.0,164.6
+Noe Valley,Private room,4.0,169.0,480.6
+Inner Richmond,Private room,1.0,70.0,69.2
+Inner Richmond,Private room,1.0,60.0,51.7
+Nob Hill,Private room,1.0,60.0,161.3
+Nob Hill,Private room,1.0,120.0,159.5
+Inner Sunset,Entire home/apt,2.0,106.0,205.2
+Inner Sunset,Private room,1.0,58.0,87.4
+Inner Sunset,Private room,1.0,58.0,44.4
+Lakeshore,Private room,1.0,45.0,3.4
+Parkside,Private room,1.0,70.0,181.1
+Western Addition,Private room,1.0,55.0,199.1
+Downtown/Civic Center,Entire home/apt,0.0,135.0,128.7
+South of Market,Entire home/apt,0.0,100.0,157.7
+Financial District,Private room,0.0,200.0,214.4
+Financial District,Private room,0.0,200.0,214.3
+Bayview,Entire home/apt,3.0,160.0,297.9
+Downtown/Civic Center,Entire home/apt,0.0,115.0,279.4
+Downtown/Civic Center,Entire home/apt,0.0,130.0,209.2
+Financial District,Entire home/apt,0.0,140.0,288.0
+Downtown/Civic Center,Entire home/apt,0.0,75.0,-4.3
+Downtown/Civic Center,Entire home/apt,0.0,74.0,132.2
+Mission,Entire home/apt,0.0,86.0,80.6
+Downtown/Civic Center,Entire home/apt,1.0,288.0,317.8
+Crocker Amazon,Entire home/apt,1.0,74.0,96.5
+Downtown/Civic Center,Entire home/apt,2.0,200.0,325.0
+Downtown/Civic Center,Entire home/apt,1.0,150.0,195.3
+Financial District,Entire home/apt,1.0,170.0,255.4
+Marina,Entire home/apt,1.0,164.0,223.2
+Marina,Entire home/apt,1.0,164.0,224.2
+Mission,Entire home/apt,1.0,150.0,157.1
+Mission,Entire home/apt,1.0,164.0,162.0
+South of Market,Entire home/apt,1.0,150.0,169.7
+South of Market,Entire home/apt,1.0,160.0,174.7
+South of Market,Entire home/apt,1.0,150.0,171.1
+South of Market,Entire home/apt,1.0,177.0,174.4
+South of Market,Entire home/apt,1.0,147.0,176.4
+South of Market,Entire home/apt,1.0,177.0,177.9
+South of Market,Entire home/apt,1.0,147.0,174.6
+South of Market,Entire home/apt,1.0,147.0,174.4
+South of Market,Entire home/apt,1.0,147.0,175.0
+South of Market,Entire home/apt,1.0,150.0,174.6
+South of Market,Entire home/apt,1.0,147.0,174.5
+South of Market,Entire home/apt,1.0,147.0,175.5
+South of Market,Entire home/apt,1.0,147.0,175.4
+South of Market,Entire home/apt,1.0,147.0,175.9
+South of Market,Entire home/apt,1.0,147.0,176.6
+South of Market,Entire home/apt,1.0,147.0,175.9
+South of Market,Entire home/apt,1.0,147.0,180.1
+South of Market,Entire home/apt,0.0,160.0,155.7
+Western Addition,Entire home/apt,1.0,157.0,167.0
+Western Addition,Private room,1.0,204.0,199.3
+Western Addition,Private room,1.0,267.0,203.8
+Western Addition,Entire home/apt,1.0,150.0,203.3
+Western Addition,Entire home/apt,1.0,150.0,208.5
+Financial District,Entire home/apt,1.0,170.0,180.4
+South of Market,Entire home/apt,1.0,150.0,105.9
+South of Market,Entire home/apt,1.0,177.0,102.4
+South of Market,Entire home/apt,1.0,147.0,139.5
+South of Market,Entire home/apt,1.0,177.0,144.1
+Western Addition,Entire home/apt,1.0,157.0,77.0
+Bernal Heights,Entire home/apt,0.0,85.0,-87.9
+Haight Ashbury,Entire home/apt,2.0,120.0,102.3
+Outer Richmond,Entire home/apt,0.0,85.0,-26.7
+Castro/Upper Market,Entire home/apt,1.0,138.0,145.8
+Haight Ashbury,Entire home/apt,1.0,138.0,62.5
+Western Addition,Entire home/apt,2.0,146.0,299.6
+Haight Ashbury,Entire home/apt,2.0,175.0,224.3
+Haight Ashbury,Entire home/apt,2.0,175.0,219.9
+Haight Ashbury,Entire home/apt,1.0,135.0,62.7
+Haight Ashbury,Entire home/apt,0.0,135.0,49.8
+North Beach,Entire home/apt,2.0,334.0,243.6
+Outer Richmond,Entire home/apt,2.0,140.0,217.7
+Pacific Heights,Entire home/apt,0.0,135.0,159.4
+Inner Sunset,Entire home/apt,1.0,126.0,547.6
+Pacific Heights,Entire home/apt,3.0,8000.0,913.0
+Bernal Heights,Private room,1.0,115.0,60.2
+Bernal Heights,Entire home/apt,1.0,100.0,111.9
+Bernal Heights,Entire home/apt,1.0,125.0,82.6
+Bernal Heights,Entire home/apt,0.0,125.0,133.9
+Inner Richmond,Private room,1.0,125.0,90.5
+Inner Richmond,Private room,1.0,132.0,175.1
+Mission,Private room,1.0,250.0,209.6
+Mission,Entire home/apt,1.0,99.0,161.3
+Mission,Private room,1.0,175.0,181.0
+Mission,Entire home/apt,2.0,185.0,251.8
+Noe Valley,Private room,1.0,76.0,88.8
+Noe Valley,Private room,1.0,125.0,114.1
+Noe Valley,Entire home/apt,1.0,155.0,246.3
+Noe Valley,Private room,1.0,132.0,126.2
+Ocean View,Private room,1.0,110.0,108.1
+Outer Richmond,Entire home/apt,1.0,145.0,113.4
+Outer Sunset,Entire home/apt,0.0,125.0,2.8
+South of Market,Entire home/apt,2.0,215.0,306.1
+South of Market,Private room,1.0,160.0,171.6
+West of Twin Peaks,Entire home/apt,6.0,316.0,828.1
+Bernal Heights,Private room,1.0,60.0,0.2
+Castro/Upper Market,Private room,1.0,61.0,-59.5
+Castro/Upper Market,Private room,1.0,145.0,184.8
+Diamond Heights,Private room,1.0,188.0,120.6
+Marina,Entire home/apt,0.0,109.0,199.5
+Noe Valley,Entire home/apt,1.0,160.0,130.7
+Ocean View,Private room,1.0,120.0,109.4
+Ocean View,Private room,1.0,89.0,105.8
+Outer Sunset,Entire home/apt,1.0,100.0,178.9
+Potrero Hill,Entire home/apt,2.0,350.0,339.8
+Western Addition,Private room,1.0,200.0,154.5
+Downtown/Civic Center,Entire home/apt,2.0,220.0,389.5
+Outer Mission,Entire home/apt,2.0,155.0,185.9
+South of Market,Entire home/apt,2.0,250.0,387.7
+South of Market,Private room,1.0,140.0,157.6
+Downtown/Civic Center,Private room,1.0,125.0,197.0
+Downtown/Civic Center,Private room,1.0,279.0,208.8
+Mission,Private room,1.0,105.0,73.2
+Excelsior,Private room,1.0,79.0,69.2
+Outer Sunset,Private room,1.0,120.0,149.7
+Outer Sunset,Private room,1.0,90.0,171.2
+Outer Sunset,Private room,1.0,130.0,132.4
+Parkside,Shared room,1.0,38.0,54.2
+Inner Richmond,Private room,2.0,350.0,199.0
+Mission,Private room,1.0,58.0,83.0
+Mission,Private room,3.0,80.0,251.0
+Mission,Private room,1.0,68.0,91.4
+Mission,Private room,1.0,72.0,96.3
+Mission,Private room,1.0,69.0,107.1
+Mission,Private room,1.0,75.0,97.7
+Bayview,Private room,1.0,100.0,26.6
+Bernal Heights,Private room,1.0,150.0,174.4
+Bernal Heights,Private room,1.0,80.0,109.5
+Castro/Upper Market,Entire home/apt,0.0,93.0,131.6
+Excelsior,Entire home/apt,2.0,200.0,239.9
+Excelsior,Entire home/apt,4.0,399.0,563.5
+Excelsior,Private room,1.0,85.0,146.2
+Lakeshore,Entire home/apt,1.0,140.0,192.2
+Marina,Entire home/apt,0.0,150.0,170.0
+Mission,Private room,1.0,135.0,133.5
+Ocean View,Private room,1.0,80.0,57.0
+Ocean View,Private room,1.0,95.0,97.7
+Outer Mission,Entire home/apt,1.0,165.0,167.7
+Russian Hill,Entire home/apt,2.0,295.0,472.5
+Western Addition,Private room,1.0,80.0,109.0
+Western Addition,Private room,1.0,150.0,252.4
+Bernal Heights,Entire home/apt,1.0,250.0,112.1
+Bernal Heights,Private room,1.0,100.0,80.2
+Haight Ashbury,Entire home/apt,2.0,350.0,385.6
+Mission,Private room,1.0,125.0,199.1
+Ocean View,Private room,1.0,65.0,85.6
+Outer Richmond,Private room,1.0,150.0,156.0
+Western Addition,Private room,1.0,95.0,156.0
+Castro/Upper Market,Private room,1.0,135.0,146.4
+Haight Ashbury,Private room,1.0,250.0,194.6
+Parkside,Private room,1.0,69.0,158.6
+Bayview,Private room,1.0,63.0,107.9
+Excelsior,Private room,1.0,79.0,162.8
+Outer Sunset,Private room,1.0,40.0,61.4
+Chinatown,Private room,1.0,120.0,147.0
+Chinatown,Private room,1.0,300.0,282.1
+Chinatown,Entire home/apt,1.0,250.0,255.7
+Downtown/Civic Center,Entire home/apt,1.0,250.0,293.5
+Financial District,Entire home/apt,1.0,250.0,336.1
+Financial District,Entire home/apt,1.0,250.0,318.6
+Castro/Upper Market,Entire home/apt,0.0,189.0,98.5
+Bayview,Private room,1.0,114.0,59.3
+Bayview,Entire home/apt,2.0,135.0,203.1
+Bernal Heights,Private room,1.0,110.0,37.6
+Bernal Heights,Private room,1.0,65.0,51.9
+Bernal Heights,Entire home/apt,1.0,116.0,98.4
+Bernal Heights,Entire home/apt,0.0,125.0,-3.1
+Bernal Heights,Private room,1.0,98.0,93.2
+Bernal Heights,Entire home/apt,1.0,125.0,75.4
+Bernal Heights,Private room,1.0,179.0,95.9
+Bernal Heights,Entire home/apt,1.0,140.0,173.4
+Bernal Heights,Entire home/apt,0.0,118.0,104.1
+Bernal Heights,Private room,3.0,250.0,397.7
+Bernal Heights,Private room,1.0,110.0,112.3
+Bernal Heights,Entire home/apt,1.0,85.0,104.5
+Castro/Upper Market,Entire home/apt,2.0,395.0,306.6
+Castro/Upper Market,Private room,1.0,99.0,96.8
+Castro/Upper Market,Entire home/apt,1.0,205.0,144.1
+Castro/Upper Market,Private room,1.0,99.0,158.4
+Castro/Upper Market,Entire home/apt,1.0,245.0,186.0
+Castro/Upper Market,Private room,1.0,99.0,99.3
+Crocker Amazon,Entire home/apt,0.0,71.0,139.5
+Excelsior,Entire home/apt,1.0,117.0,9.3
+Excelsior,Private room,1.0,119.0,63.9
+Glen Park,Private room,1.0,100.0,67.4
+Haight Ashbury,Entire home/apt,1.0,195.0,179.0
+Haight Ashbury,Private room,1.0,139.0,58.2
+Haight Ashbury,Entire home/apt,1.0,135.0,97.3
+Inner Richmond,Entire home/apt,2.0,300.0,326.4
+Inner Sunset,Entire home/apt,1.0,105.0,112.1
+Inner Sunset,Private room,1.0,90.0,46.5
+Inner Sunset,Entire home/apt,1.0,175.0,147.2
+Inner Sunset,Entire home/apt,2.0,190.0,189.4
+Inner Sunset,Private room,1.0,109.0,145.4
+Lakeshore,Private room,1.0,108.0,63.8
+Mission,Private room,1.0,135.0,94.8
+Mission,Entire home/apt,1.0,199.0,153.2
+Mission,Entire home/apt,2.0,251.0,332.7
+Mission,Entire home/apt,0.0,210.0,90.5
+Mission,Entire home/apt,2.0,175.0,210.0
+Mission,Entire home/apt,1.0,145.0,183.3
+Mission,Entire home/apt,1.0,100.0,133.9
+Mission,Private room,1.0,90.0,126.8
+Mission,Entire home/apt,2.0,315.0,258.5
+Mission,Private room,1.0,145.0,64.9
+Mission,Private room,1.0,125.0,144.4
+Mission,Entire home/apt,1.0,169.0,247.2
+Mission,Entire home/apt,1.0,140.0,148.1
+Noe Valley,Entire home/apt,2.0,310.0,370.9
+Noe Valley,Entire home/apt,1.0,145.0,162.2
+Noe Valley,Private room,1.0,129.0,147.1
+Noe Valley,Entire home/apt,1.0,180.0,121.0
+Outer Mission,Private room,1.0,200.0,54.1
+Outer Mission,Entire home/apt,1.0,149.0,155.3
+Outer Mission,Entire home/apt,0.0,125.0,34.1
+Outer Mission,Entire home/apt,2.0,159.0,294.1
+Outer Mission,Entire home/apt,1.0,140.0,131.4
+Outer Mission,Entire home/apt,1.0,85.0,131.7
+Outer Richmond,Entire home/apt,1.0,150.0,115.5
+Outer Sunset,Entire home/apt,1.0,175.0,193.8
+Outer Sunset,Private room,1.0,90.0,24.0
+Outer Sunset,Entire home/apt,1.0,100.0,103.1
+Pacific Heights,Entire home/apt,1.0,210.0,201.2
+Pacific Heights,Entire home/apt,1.0,350.0,218.9
+Pacific Heights,Entire home/apt,0.0,99.0,181.2
+Pacific Heights,Private room,1.0,200.0,217.2
+Parkside,Entire home/apt,1.0,211.0,130.5
+Parkside,Entire home/apt,1.0,185.0,274.3
+Parkside,Entire home/apt,1.0,175.0,138.8
+Parkside,Entire home/apt,2.0,250.0,274.3
+Parkside,Private room,1.0,80.0,145.4
+Potrero Hill,Entire home/apt,1.0,275.0,177.6
+Russian Hill,Entire home/apt,1.0,350.0,277.5
+Russian Hill,Entire home/apt,2.0,293.0,375.4
+Russian Hill,Entire home/apt,2.0,450.0,422.7
+South of Market,Entire home/apt,0.0,214.0,134.3
+South of Market,Private room,1.0,119.0,203.4
+Twin Peaks,Entire home/apt,2.0,550.0,358.1
+West of Twin Peaks,Private room,1.0,98.0,58.1
+West of Twin Peaks,Private room,1.0,75.0,20.0
+West of Twin Peaks,Entire home/apt,1.0,125.0,188.6
+Western Addition,Entire home/apt,1.0,150.0,199.1
+Western Addition,Private room,1.0,125.0,137.8
+Western Addition,Entire home/apt,4.0,750.0,517.4
+Western Addition,Private room,1.0,99.0,124.6
+Western Addition,Entire home/apt,2.0,99.0,324.6
+Western Addition,Entire home/apt,1.0,210.0,263.7
+Western Addition,Entire home/apt,1.0,200.0,300.5
+Western Addition,Private room,1.0,159.0,164.5
+Bayview,Private room,1.0,136.0,59.9
+Bernal Heights,Entire home/apt,3.0,230.0,385.8
+Bernal Heights,Entire home/apt,3.0,439.0,398.2
+Castro/Upper Market,Entire home/apt,0.0,120.0,38.9
+Castro/Upper Market,Private room,1.0,126.0,68.9
+Castro/Upper Market,Entire home/apt,3.0,740.0,452.7
+Castro/Upper Market,Private room,1.0,123.0,127.9
+Castro/Upper Market,Entire home/apt,3.0,475.0,554.4
+Castro/Upper Market,Entire home/apt,2.0,159.0,290.6
+Castro/Upper Market,Private room,1.0,199.0,98.5
+Crocker Amazon,Entire home/apt,1.0,88.0,67.6
+Glen Park,Entire home/apt,2.0,219.0,319.1
+Haight Ashbury,Private room,1.0,130.0,75.6
+Inner Richmond,Entire home/apt,3.0,230.0,397.1
+Inner Sunset,Private room,1.0,63.0,142.3
+Mission,Entire home/apt,2.0,215.0,290.8
+Mission,Private room,1.0,105.0,110.5
+Mission,Private room,1.0,85.0,202.8
+Mission,Private room,1.0,89.0,200.1
+Mission,Entire home/apt,3.0,336.0,357.9
+Mission,Entire home/apt,1.0,245.0,230.0
+Mission,Entire home/apt,2.0,549.0,315.6
+Mission,Entire home/apt,2.0,340.0,401.5
+Nob Hill,Entire home/apt,3.0,200.0,462.5
+Noe Valley,Private room,1.0,95.0,73.6
+Noe Valley,Private room,1.0,101.0,137.9
+North Beach,Entire home/apt,1.0,135.0,215.7
+Outer Mission,Entire home/apt,3.0,250.0,474.4
+Outer Sunset,Entire home/apt,1.0,118.0,116.6
+Potrero Hill,Entire home/apt,1.0,280.0,203.6
+Potrero Hill,Entire home/apt,3.0,400.0,404.8
+Russian Hill,Private room,1.0,160.0,196.9
+Seacliff,Private room,1.0,130.0,348.2
+Seacliff,Private room,1.0,115.0,373.7
+South of Market,Entire home/apt,1.0,123.0,315.9
+West of Twin Peaks,Entire home/apt,3.0,425.0,370.0
+Western Addition,Private room,1.0,135.0,230.9
+Western Addition,Private room,1.0,99.0,176.0
+Western Addition,Entire home/apt,2.0,278.0,342.4
+Bernal Heights,Entire home/apt,1.0,164.0,45.8
+Castro/Upper Market,Entire home/apt,3.0,549.0,378.7
+Excelsior,Private room,1.0,45.0,51.4
+Excelsior,Entire home/apt,3.0,155.0,365.6
+Inner Richmond,Private room,1.0,100.0,97.5
+Lakeshore,Private room,1.0,95.0,85.3
+Lakeshore,Private room,1.0,85.0,88.8
+Mission,Private room,1.0,150.0,177.4
+Noe Valley,Entire home/apt,2.0,340.0,354.7
+Outer Richmond,Entire home/apt,3.0,199.0,443.9
+Outer Sunset,Private room,1.0,85.0,111.1
+Pacific Heights,Entire home/apt,1.0,180.0,224.3
+South of Market,Private room,1.0,176.0,180.7
+South of Market,Entire home/apt,2.0,319.0,312.7
+Visitacion Valley,Private room,1.0,125.0,67.6
+Western Addition,Entire home/apt,3.0,550.0,426.3
+Western Addition,Private room,1.0,120.0,127.2
+Western Addition,Private room,1.0,150.0,200.3
+Castro/Upper Market,Private room,1.0,95.0,100.1
+Castro/Upper Market,Private room,1.0,80.0,97.5
+Castro/Upper Market,Private room,1.0,100.0,112.7
+Castro/Upper Market,Entire home/apt,0.0,136.0,181.6
+Crocker Amazon,Entire home/apt,2.0,200.0,282.1
+Haight Ashbury,Private room,1.0,150.0,147.7
+Haight Ashbury,Private room,1.0,199.0,101.8
+Inner Richmond,Entire home/apt,3.0,399.0,395.5
+Lakeshore,Private room,1.0,75.0,48.6
+Ocean View,Private room,1.0,99.0,75.4
+Outer Sunset,Private room,1.0,149.0,91.5
+Outer Sunset,Private room,1.0,100.0,89.9
+Outer Sunset,Private room,1.0,120.0,119.2
+Outer Sunset,Private room,1.0,120.0,120.4
+Outer Sunset,Private room,1.0,100.0,176.3
+Parkside,Private room,1.0,73.0,145.4
+Russian Hill,Entire home/apt,1.0,214.0,224.6
+Western Addition,Entire home/apt,1.0,225.0,188.7
+Western Addition,Private room,1.0,175.0,156.4
+Marina,Private room,1.0,109.0,187.5
+Noe Valley,Entire home/apt,1.0,199.0,129.3
+Outer Sunset,Entire home/apt,0.0,160.0,28.3
+Western Addition,Private room,1.0,95.0,171.2
+Castro/Upper Market,Private room,1.0,74.0,189.6
+Visitacion Valley,Private room,1.0,50.0,19.5
+Western Addition,Entire home/apt,2.0,675.0,416.9
+Outer Mission,Private room,1.0,90.0,70.3
+Pacific Heights,Private room,1.0,59.0,95.7
+Pacific Heights,Entire home/apt,1.0,130.0,228.2
+Downtown/Civic Center,Entire home/apt,0.0,145.0,15.9
+Downtown/Civic Center,Entire home/apt,0.0,114.0,108.9
+Downtown/Civic Center,Entire home/apt,0.0,138.0,195.9
+Nob Hill,Entire home/apt,1.0,138.0,233.9
+Potrero Hill,Entire home/apt,3.0,296.0,26.5
+Castro/Upper Market,Entire home/apt,2.0,235.0,281.8
+Downtown/Civic Center,Entire home/apt,0.0,123.0,75.4
+Downtown/Civic Center,Entire home/apt,1.0,156.0,158.8
+Haight Ashbury,Entire home/apt,3.0,244.0,395.3
+Haight Ashbury,Entire home/apt,1.0,178.0,131.7
+Mission,Entire home/apt,1.0,123.0,48.4
+Mission,Entire home/apt,3.0,207.0,293.9
+Mission,Entire home/apt,1.0,135.0,62.4
+Mission,Entire home/apt,3.0,197.0,281.5
+Mission,Entire home/apt,3.0,219.0,286.9
+Mission,Entire home/apt,1.0,172.0,85.9
+Mission,Entire home/apt,1.0,172.0,143.7
+Nob Hill,Entire home/apt,0.0,122.0,72.8
+Nob Hill,Entire home/apt,0.0,140.0,82.1
+Nob Hill,Entire home/apt,1.0,172.0,137.8
+Nob Hill,Entire home/apt,3.0,270.0,413.7
+Nob Hill,Entire home/apt,2.0,215.0,301.1
+Nob Hill,Entire home/apt,1.0,172.0,207.2
+Potrero Hill,Entire home/apt,1.0,199.0,107.5
+South of Market,Entire home/apt,3.0,240.0,347.8
+South of Market,Entire home/apt,1.0,186.0,118.5
+South of Market,Entire home/apt,2.0,243.0,262.9
+South of Market,Entire home/apt,0.0,125.0,81.8
+South of Market,Entire home/apt,0.0,125.0,82.2
+South of Market,Entire home/apt,1.0,157.0,137.5
+Western Addition,Entire home/apt,0.0,143.0,54.2
+Western Addition,Entire home/apt,4.0,333.0,535.6
+Western Addition,Entire home/apt,1.0,157.0,208.4
+Western Addition,Entire home/apt,3.0,283.0,469.9
+Western Addition,Entire home/apt,3.0,283.0,408.5
+Bayview,Entire home/apt,1.0,118.0,59.3
+Bayview,Entire home/apt,0.0,115.0,72.4
+Bernal Heights,Entire home/apt,2.0,199.0,225.5
+Bernal Heights,Entire home/apt,1.0,88.0,155.1
+Castro/Upper Market,Entire home/apt,0.0,195.0,146.9
+Crocker Amazon,Private room,1.0,98.0,8.4
+Haight Ashbury,Entire home/apt,0.0,205.0,117.1
+Inner Richmond,Private room,1.0,100.0,12.6
+Inner Richmond,Entire home/apt,1.0,185.0,107.4
+Inner Sunset,Entire home/apt,1.0,300.0,276.0
+Inner Sunset,Entire home/apt,3.0,450.0,490.2
+Mission,Entire home/apt,2.0,200.0,264.0
+Mission,Private room,1.0,120.0,126.8
+Mission,Entire home/apt,3.0,475.0,576.1
+Noe Valley,Private room,1.0,99.0,105.8
+Noe Valley,Entire home/apt,1.0,190.0,165.0
+North Beach,Entire home/apt,2.0,270.0,300.8
+Outer Mission,Entire home/apt,1.0,115.0,122.6
+Outer Richmond,Private room,1.0,128.0,113.5
+Outer Sunset,Private room,1.0,90.0,54.2
+Outer Sunset,Entire home/apt,2.0,180.0,375.9
+Pacific Heights,Entire home/apt,0.0,140.0,204.4
+Potrero Hill,Entire home/apt,1.0,215.0,187.6
+South of Market,Private room,1.0,100.0,132.9
+South of Market,Private room,1.0,200.0,192.5
+Visitacion Valley,Entire home/apt,1.0,101.0,83.3
+Visitacion Valley,Entire home/apt,2.0,160.0,267.9
+West of Twin Peaks,Private room,1.0,159.0,90.7
+West of Twin Peaks,Entire home/apt,1.0,130.0,159.0
+Western Addition,Private room,1.0,90.0,113.8
+Bernal Heights,Private room,1.0,75.0,37.5
+Bernal Heights,Private room,1.0,100.0,44.6
+Bernal Heights,Entire home/apt,1.0,145.0,131.6
+Bernal Heights,Private room,1.0,139.0,170.2
+Bernal Heights,Entire home/apt,2.0,400.0,398.6
+Castro/Upper Market,Entire home/apt,1.0,169.0,116.2
+Castro/Upper Market,Private room,1.0,150.0,163.9
+Chinatown,Entire home/apt,2.0,349.0,296.8
+Diamond Heights,Private room,1.0,80.0,93.1
+Inner Richmond,Entire home/apt,2.0,282.0,303.7
+Inner Sunset,Entire home/apt,1.0,199.0,130.1
+Mission,Private room,1.0,173.0,129.8
+North Beach,Entire home/apt,2.0,400.0,394.2
+Outer Richmond,Private room,1.0,129.0,7.3
+Outer Richmond,Entire home/apt,3.0,250.0,449.0
+Outer Richmond,Private room,1.0,125.0,99.9
+Outer Sunset,Private room,1.0,90.0,3.8
+Potrero Hill,Entire home/apt,2.0,125.0,288.6
+Potrero Hill,Private room,1.0,150.0,197.1
+Seacliff,Entire home/apt,3.0,400.0,632.2
+Bernal Heights,Private room,1.0,86.0,137.8
+Bernal Heights,Private room,1.0,117.0,140.2
+Downtown/Civic Center,Entire home/apt,1.0,140.0,248.6
+Excelsior,Private room,1.0,65.0,41.0
+Mission,Private room,1.0,280.0,137.1
+Noe Valley,Entire home/apt,0.0,130.0,139.8
+Outer Richmond,Entire home/apt,1.0,79.0,124.4
+Outer Sunset,Private room,1.0,80.0,69.2
+Pacific Heights,Private room,1.0,139.0,162.2
+Pacific Heights,Private room,1.0,139.0,160.6
+Parkside,Private room,1.0,98.0,215.6
+South of Market,Entire home/apt,2.0,150.0,486.6
+South of Market,Entire home/apt,0.0,125.0,114.4
+Bernal Heights,Private room,1.0,60.0,129.3
+Haight Ashbury,Entire home/apt,4.0,500.0,527.1
+Inner Richmond,Entire home/apt,1.0,225.0,206.0
+Marina,Private room,1.0,145.0,242.8
+Noe Valley,Entire home/apt,2.0,220.0,284.4
+Outer Mission,Private room,1.0,69.0,49.4
+Outer Mission,Private room,1.0,69.0,49.7
+Outer Richmond,Private room,1.0,73.0,44.3
+Outer Sunset,Private room,1.0,74.0,94.5
+Visitacion Valley,Entire home/apt,3.0,480.0,438.2
+Western Addition,Entire home/apt,2.0,325.0,389.5
+Lakeshore,Private room,3.0,265.0,326.0
+Pacific Heights,Entire home/apt,1.0,245.0,319.9
+Bernal Heights,Entire home/apt,3.0,699.0,489.2
+Bernal Heights,Private room,1.0,119.0,80.4
+Castro/Upper Market,Entire home/apt,0.0,199.0,161.4
+South of Market,Entire home/apt,1.0,225.0,275.3
+Downtown/Civic Center,Private room,1.0,219.0,179.2
+Downtown/Civic Center,Private room,1.0,209.0,185.7
+Outer Mission,Private room,1.0,85.0,71.3
+Outer Mission,Private room,1.0,110.0,95.8
+Potrero Hill,Private room,2.0,280.0,328.1
+Haight Ashbury,Shared room,1.0,100.0,79.6
+Haight Ashbury,Private room,1.0,100.0,160.8
+Haight Ashbury,Private room,1.0,90.0,70.4
+Haight Ashbury,Private room,1.0,100.0,131.5
+Inner Richmond,Entire home/apt,1.0,132.0,54.8
+Inner Richmond,Entire home/apt,2.0,140.0,189.7
+Potrero Hill,Entire home/apt,1.0,162.0,81.0
+Russian Hill,Entire home/apt,3.0,344.0,503.1
+South of Market,Entire home/apt,0.0,123.0,50.0
+South of Market,Entire home/apt,0.0,123.0,54.4
+South of Market,Entire home/apt,0.0,127.0,56.3
+South of Market,Entire home/apt,0.0,123.0,57.6
+South of Market,Entire home/apt,1.0,179.0,219.5
+Western Addition,Entire home/apt,0.0,122.0,69.5
+Western Addition,Entire home/apt,2.0,235.0,325.9
+Bernal Heights,Private room,1.0,105.0,107.9
+Bernal Heights,Entire home/apt,1.0,210.0,181.0
+Castro/Upper Market,Entire home/apt,2.0,175.0,378.7
+Castro/Upper Market,Entire home/apt,2.0,99.0,223.9
+Castro/Upper Market,Private room,1.0,124.0,102.2
+Castro/Upper Market,Private room,1.0,75.0,177.1
+Excelsior,Entire home/apt,3.0,200.0,319.4
+Haight Ashbury,Entire home/apt,3.0,905.0,483.4
+Haight Ashbury,Private room,1.0,150.0,119.8
+Haight Ashbury,Private room,1.0,102.0,53.3
+Haight Ashbury,Entire home/apt,3.0,185.0,379.9
+Inner Richmond,Private room,2.0,230.0,358.0
+Inner Sunset,Entire home/apt,2.0,229.0,237.0
+Lakeshore,Entire home/apt,1.0,250.0,111.6
+Mission,Entire home/apt,0.0,149.0,84.9
+Mission,Entire home/apt,2.0,200.0,305.6
+Mission,Entire home/apt,1.0,210.0,200.5
+Mission,Entire home/apt,1.0,160.0,106.8
+Mission,Entire home/apt,2.0,327.0,369.0
+Mission,Entire home/apt,1.0,250.0,179.8
+Mission,Entire home/apt,1.0,350.0,268.8
+Mission,Private room,1.0,95.0,88.1
+Nob Hill,Entire home/apt,1.0,150.0,286.4
+Noe Valley,Entire home/apt,2.0,350.0,206.9
+Noe Valley,Entire home/apt,3.0,350.0,412.5
+Noe Valley,Entire home/apt,0.0,109.0,196.6
+Ocean View,Private room,1.0,99.0,87.0
+Ocean View,Private room,1.0,95.0,58.4
+Ocean View,Entire home/apt,1.0,78.0,133.1
+Outer Mission,Private room,1.0,123.0,118.2
+Outer Sunset,Entire home/apt,1.0,105.0,175.4
+Outer Sunset,Entire home/apt,2.0,139.0,278.6
+Outer Sunset,Entire home/apt,1.0,140.0,134.5
+Outer Sunset,Private room,1.0,190.0,89.3
+Outer Sunset,Entire home/apt,1.0,150.0,175.9
+Pacific Heights,Entire home/apt,4.0,375.0,623.8
+Parkside,Entire home/apt,2.0,183.0,262.0
+Potrero Hill,Entire home/apt,3.0,925.0,509.3
+Potrero Hill,Entire home/apt,1.0,110.0,165.8
+Potrero Hill,Entire home/apt,0.0,224.0,248.3
+Russian Hill,Entire home/apt,2.0,399.0,455.2
+Russian Hill,Private room,1.0,111.0,184.9
+Seacliff,Private room,1.0,94.0,359.0
+South of Market,Entire home/apt,2.0,550.0,448.1
+South of Market,Entire home/apt,1.0,160.0,185.2
+South of Market,Entire home/apt,1.0,191.0,297.8
+South of Market,Entire home/apt,1.0,975.0,740.5
+Twin Peaks,Entire home/apt,1.0,145.0,309.6
+Twin Peaks,Entire home/apt,1.0,125.0,211.3
+Western Addition,Entire home/apt,2.0,295.0,273.2
+Western Addition,Entire home/apt,1.0,155.0,226.1
+Western Addition,Entire home/apt,1.0,250.0,258.1
+Western Addition,Private room,1.0,80.0,145.9
+Bayview,Private room,1.0,36.0,122.2
+Bernal Heights,Private room,1.0,90.0,112.2
+Castro/Upper Market,Entire home/apt,0.0,175.0,211.1
+Castro/Upper Market,Entire home/apt,0.0,85.0,83.0
+Castro/Upper Market,Entire home/apt,1.0,345.0,235.3
+Castro/Upper Market,Private room,1.0,120.0,182.6
+Downtown/Civic Center,Private room,1.0,79.0,172.9
+Inner Richmond,Entire home/apt,1.0,128.0,131.6
+Inner Sunset,Entire home/apt,3.0,360.0,428.8
+Marina,Entire home/apt,2.0,305.0,441.3
+Mission,Entire home/apt,1.0,225.0,184.1
+Mission,Private room,1.0,134.0,133.6
+Mission,Entire home/apt,3.0,650.0,644.0
+Mission,Private room,1.0,99.0,97.0
+Mission,Private room,1.0,185.0,210.2
+Noe Valley,Private room,1.0,65.0,47.1
+North Beach,Entire home/apt,1.0,118.0,193.6
+North Beach,Entire home/apt,1.0,143.0,212.5
+Outer Richmond,Entire home/apt,4.0,398.0,551.4
+Outer Sunset,Entire home/apt,2.0,179.0,274.7
+Parkside,Entire home/apt,1.0,135.0,169.0
+Potrero Hill,Private room,1.0,155.0,103.2
+South of Market,Private room,1.0,150.0,150.0
+South of Market,Entire home/apt,2.0,250.0,423.3
+Twin Peaks,Private room,2.0,425.0,364.1
+Twin Peaks,Private room,1.0,200.0,194.2
+Twin Peaks,Entire home/apt,2.0,159.0,380.7
+Bernal Heights,Entire home/apt,3.0,250.0,520.7
+Castro/Upper Market,Private room,1.0,89.0,67.7
+Excelsior,Private room,1.0,70.0,59.9
+Haight Ashbury,Private room,1.0,195.0,111.4
+Haight Ashbury,Entire home/apt,6.0,600.0,813.7
+Marina,Entire home/apt,2.0,485.0,389.3
+Marina,Private room,1.0,395.0,255.0
+Mission,Entire home/apt,3.0,420.0,455.0
+Mission,Private room,1.0,175.0,190.4
+Ocean View,Entire home/apt,0.0,99.0,3.1
+Outer Sunset,Entire home/apt,4.0,495.0,565.6
+Outer Sunset,Entire home/apt,1.0,135.0,144.3
+Pacific Heights,Private room,1.0,186.0,248.2
+Pacific Heights,Private room,1.0,350.0,324.6
+Potrero Hill,Entire home/apt,3.0,450.0,526.8
+Russian Hill,Private room,1.0,70.0,192.2
+Western Addition,Entire home/apt,1.0,290.0,284.1
+Haight Ashbury,Entire home/apt,3.0,400.0,429.0
+Inner Richmond,Entire home/apt,2.0,230.0,371.2
+Mission,Entire home/apt,1.0,200.0,148.3
+Mission,Private room,1.0,120.0,225.2
+Mission,Entire home/apt,2.0,375.0,451.4
+Mission,Private room,1.0,150.0,213.3
+Western Addition,Entire home/apt,3.0,1100.0,492.4
+Castro/Upper Market,Entire home/apt,3.0,233.0,345.8
+Nob Hill,Private room,1.0,150.0,214.1
+Haight Ashbury,Entire home/apt,2.0,150.0,287.8
+Chinatown,Shared room,1.0,30.0,73.7
+Chinatown,Shared room,1.0,30.0,152.5
+Chinatown,Shared room,1.0,30.0,113.2
+Noe Valley,Entire home/apt,2.0,331.0,364.4
+Russian Hill,Private room,2.0,299.0,340.9
+Russian Hill,Private room,3.0,449.0,487.9
+Outer Mission,Entire home/apt,4.0,209.0,289.2
+Downtown/Civic Center,Entire home/apt,1.0,245.0,200.7
+Castro/Upper Market,Private room,1.0,68.0,102.1
+Castro/Upper Market,Private room,1.0,65.0,73.4
+Western Addition,Entire home/apt,1.0,300.0,252.2
+Downtown/Civic Center,Private room,0.0,180.0,177.0
+Downtown/Civic Center,Private room,0.0,190.0,177.4
+Downtown/Civic Center,Private room,0.0,169.0,161.2
+Downtown/Civic Center,Private room,0.0,180.0,165.8
+Downtown/Civic Center,Private room,0.0,179.0,159.7
+Downtown/Civic Center,Private room,0.0,250.0,180.1
+Downtown/Civic Center,Private room,0.0,190.0,176.4
+Downtown/Civic Center,Private room,0.0,180.0,178.9
+Downtown/Civic Center,Private room,0.0,180.0,176.7
+Downtown/Civic Center,Entire home/apt,0.0,269.0,305.3
+Downtown/Civic Center,Private room,2.0,195.0,313.2
+Downtown/Civic Center,Private room,1.0,140.0,171.1
+Downtown/Civic Center,Entire home/apt,1.0,229.0,362.4
+Downtown/Civic Center,Entire home/apt,1.0,229.0,343.7
+Bayview,Entire home/apt,1.0,95.0,91.1
+Bayview,Entire home/apt,2.0,210.0,240.6
+Bernal Heights,Entire home/apt,4.0,498.0,539.0
+Castro/Upper Market,Entire home/apt,3.0,450.0,445.1
+Castro/Upper Market,Entire home/apt,2.0,300.0,364.8
+Castro/Upper Market,Private room,1.0,170.0,88.4
+Castro/Upper Market,Entire home/apt,2.0,450.0,393.2
+Castro/Upper Market,Private room,1.0,115.0,117.7
+Castro/Upper Market,Entire home/apt,0.0,250.0,151.0
+Excelsior,Private room,1.0,100.0,82.0
+Haight Ashbury,Entire home/apt,3.0,370.0,515.1
+Haight Ashbury,Entire home/apt,1.0,190.0,224.3
+Inner Richmond,Entire home/apt,4.0,350.0,565.3
+Mission,Entire home/apt,2.0,148.0,345.0
+Mission,Entire home/apt,1.0,145.0,146.8
+Mission,Entire home/apt,2.0,185.0,335.6
+Nob Hill,Entire home/apt,0.0,151.0,167.8
+Noe Valley,Entire home/apt,3.0,295.0,414.9
+Noe Valley,Entire home/apt,1.0,250.0,146.5
+North Beach,Entire home/apt,3.0,699.0,510.8
+North Beach,Entire home/apt,1.0,151.0,308.3
+Outer Mission,Entire home/apt,2.0,289.0,345.2
+Pacific Heights,Entire home/apt,1.0,150.0,257.1
+Parkside,Entire home/apt,1.0,135.0,225.7
+Potrero Hill,Private room,1.0,145.0,171.5
+South of Market,Private room,1.0,153.0,172.9
+South of Market,Entire home/apt,0.0,75.0,174.9
+Twin Peaks,Entire home/apt,1.0,148.0,198.1
+Western Addition,Entire home/apt,1.0,119.0,168.7
+Western Addition,Entire home/apt,2.0,160.0,337.0
+Western Addition,Entire home/apt,3.0,450.0,557.3
+Castro/Upper Market,Entire home/apt,2.0,270.0,288.8
+Castro/Upper Market,Entire home/apt,2.0,295.0,395.2
+Downtown/Civic Center,Private room,1.0,199.0,190.7
+Downtown/Civic Center,Private room,1.0,199.0,197.5
+Mission,Private room,1.0,139.0,96.6
+Nob Hill,Entire home/apt,2.0,143.0,379.2
+Noe Valley,Entire home/apt,3.0,575.0,563.4
+Noe Valley,Entire home/apt,1.0,99.0,68.2
+North Beach,Entire home/apt,1.0,125.0,338.6
+Outer Sunset,Private room,1.0,75.0,144.2
+Potrero Hill,Private room,1.0,129.0,146.7
+Potrero Hill,Entire home/apt,1.0,150.0,206.0
+Potrero Hill,Private room,1.0,130.0,160.5
+Potrero Hill,Private room,1.0,125.0,140.9
+Potrero Hill,Private room,4.0,425.0,586.8
+South of Market,Private room,1.0,125.0,167.4
+Western Addition,Entire home/apt,2.0,310.0,388.8
+Western Addition,Private room,1.0,99.0,139.4
+Bernal Heights,Entire home/apt,2.0,350.0,336.9
+Excelsior,Entire home/apt,0.0,109.0,35.0
+Haight Ashbury,Entire home/apt,2.0,1000.0,530.3
+Marina,Entire home/apt,1.0,165.0,258.1
+Mission,Private room,1.0,89.0,96.2
+Mission,Entire home/apt,3.0,232.0,385.2
+Mission,Private room,1.0,100.0,139.7
+Ocean View,Private room,1.0,69.0,129.8
+Ocean View,Entire home/apt,1.0,116.0,103.2
+South of Market,Entire home/apt,2.0,450.0,403.9
+Haight Ashbury,Private room,1.0,88.0,112.9
+Inner Richmond,Entire home/apt,0.0,75.0,53.9
+Mission,Private room,1.0,115.0,223.5
+Mission,Private room,1.0,100.0,224.2
+Outer Richmond,Private room,1.0,100.0,122.7
+Outer Sunset,Private room,1.0,85.0,100.0
+South of Market,Private room,1.0,100.0,195.2
+South of Market,Private room,1.0,80.0,216.4
+Twin Peaks,Entire home/apt,1.0,140.0,223.7
+Western Addition,Private room,1.0,140.0,268.3
+Bayview,Private room,1.0,70.0,114.4
+Downtown/Civic Center,Entire home/apt,0.0,150.0,159.1
+Pacific Heights,Private room,1.0,139.0,260.5
+Bayview,Private room,1.0,50.0,37.6
+Inner Richmond,Private room,1.0,200.0,122.4
+Mission,Entire home/apt,1.0,108.0,152.3
+Presidio Heights,Private room,1.0,189.0,254.3
+Mission,Shared room,1.0,55.0,-27.1
+Western Addition,Private room,1.0,119.0,188.6
+Western Addition,Private room,1.0,199.0,274.9
+Downtown/Civic Center,Entire home/apt,1.0,1200.0,347.1
+Downtown/Civic Center,Entire home/apt,1.0,450.0,348.2
+Downtown/Civic Center,Entire home/apt,1.0,1200.0,307.1
+North Beach,Entire home/apt,3.0,750.0,537.2
+Pacific Heights,Entire home/apt,1.0,325.0,302.0
+Downtown/Civic Center,Entire home/apt,0.0,249.0,183.4
+Downtown/Civic Center,Private room,1.0,269.0,172.9
+Downtown/Civic Center,Entire home/apt,0.0,259.0,240.7
+Downtown/Civic Center,Entire home/apt,0.0,239.0,227.2
